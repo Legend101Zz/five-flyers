@@ -73,3 +73,8 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 
 ### 2023-01-30
 - Correct the log line so a failure names the thing that actually failed.
+
+### 2023-01-31
+- Extract the lint rule so the reported count matches the count actually performed.
+- Pin the graceful shutdown so the reported count matches the count actually performed.
+- Instrument the pagination cursor so a stale cache cannot outlive its source.
