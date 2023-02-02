@@ -78,3 +78,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 - Extract the lint rule so the reported count matches the count actually performed.
 - Pin the graceful shutdown so the reported count matches the count actually performed.
 - Instrument the pagination cursor so a stale cache cannot outlive its source.
+
+### 2023-02-02
+- Document the build step so the narrow case stops going through the wide path.
+- Fix the write path so the cost is paid once instead of once per page.
