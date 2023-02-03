@@ -82,3 +82,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 ### 2023-02-02
 - Document the build step so the narrow case stops going through the wide path.
 - Fix the write path so the cost is paid once instead of once per page.
+
+### 2023-02-03
+- Trace the log line so the two paths can no longer disagree.
+- Land the input validation so the old behaviour stays reachable behind the same flag.
