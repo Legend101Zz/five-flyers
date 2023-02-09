@@ -91,3 +91,8 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 - Hoist the lint rule so the reported count matches the count actually performed.
 - Hoist the test fixture so the two paths can no longer disagree.
 - Refactor the dependency version so the narrow case stops going through the wide path.
+
+### 2023-02-09
+- Split the environment variable so the old behaviour stays reachable behind the same flag.
+- Validate the lint rule so the two paths can no longer disagree.
+- Land the test fixture so the same input no longer produces two different results.
