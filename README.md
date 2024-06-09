@@ -96,3 +96,6 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 - Split the environment variable so the old behaviour stays reachable behind the same flag.
 - Validate the lint rule so the two paths can no longer disagree.
 - Land the test fixture so the same input no longer produces two different results.
+
+### 2024-06-09
+- Unify the environment variable so the narrow case stops going through the wide path.
