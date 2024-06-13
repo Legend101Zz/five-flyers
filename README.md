@@ -99,3 +99,8 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 
 ### 2024-06-09
 - Unify the environment variable so the narrow case stops going through the wide path.
+
+### 2024-06-13
+- Guard the error message so the same input no longer produces two different results.
+- Rework the dependency version so the ordering holds across runs.
+- Pin the request handler so a truncated input is rejected rather than silently accepted.
