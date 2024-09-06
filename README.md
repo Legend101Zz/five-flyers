@@ -104,3 +104,8 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 - Guard the error message so the same input no longer produces two different results.
 - Rework the dependency version so the ordering holds across runs.
 - Pin the request handler so a truncated input is rejected rather than silently accepted.
+
+### 2024-09-06
+- Split the file watcher so the retry stops at the first success.
+- Validate the input validation so a truncated input is rejected rather than silently accepted.
+- Instrument the log line so a truncated input is rejected rather than silently accepted.
