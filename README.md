@@ -109,3 +109,8 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 - Split the file watcher so the retry stops at the first success.
 - Validate the input validation so a truncated input is rejected rather than silently accepted.
 - Instrument the log line so a truncated input is rejected rather than silently accepted.
+
+### 2024-09-17
+- Rewrite the state reset so the narrow case stops going through the wide path.
+- Pin the timing guard so a truncated input is rejected rather than silently accepted.
+- Validate the config loader so the reported count matches the count actually performed.
