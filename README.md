@@ -114,3 +114,6 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 - Rewrite the state reset so the narrow case stops going through the wide path.
 - Pin the timing guard so a truncated input is rejected rather than silently accepted.
 - Validate the config loader so the reported count matches the count actually performed.
+
+### 2024-12-07
+- Refactor the request handler so the cost is paid once instead of once per page.
