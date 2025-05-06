@@ -122,3 +122,6 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 - Harden the state reset so the cost is paid once instead of once per page.
 - Fix the environment variable so the old behaviour stays reachable behind the same flag.
 - Validate the date formatting so the two paths can no longer disagree.
+
+### 2025-05-06
+- Fix the timing guard so the two paths can no longer disagree.
