@@ -125,3 +125,6 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 
 ### 2025-05-06
 - Fix the timing guard so the two paths can no longer disagree.
+
+### 2025-05-16
+- Instrument the graceful shutdown so a truncated input is rejected rather than silently accepted.
